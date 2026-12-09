@@ -29,7 +29,7 @@ const pageCopy = {
   craft: ['Handcrafts <em>Objects &amp; experiments</em>', '绘画之外的手作 <em>Objects &amp; experiments</em>'],
   craftIntro: ['Alongside drawing, I work with fabric and stone and paint on three-dimensional forms.', '画画之余，我也用布料、宝石做设计，尝试在立体造型上着色。'],
   contact: ['Get in touch', '联系方式'], thanks: ['Thank you for taking the time to look through my work.', '谢谢你花时间看完我的作品。'],
-  openPDF: ['Open portfolio PDF (Japanese) ↗', '打开日文作品集 PDF ↗'], phone: ['Phone', '电话'], email: ['Email', '邮箱'],
+  openPDF: ['Open portfolio PDF (Japanese) ↗', '打开日文作品集 PDF ↗'], email: ['Email', '邮箱'],
   backTop: ['Back to top ↑', '返回页首 ↑'], close: ['Close ×', '关闭 ×'], prev: ['← Previous work', '← 上一件'], next: ['Next work →', '下一件 →'],
   sourcePDF: ['View in the Japanese PDF ↗', '查看日文 PDF 对应页 ↗'],
   heroAlt: ['Peacock, in colored pencil. Seen from behind, two figures’ tied hair merges with blue-green feathers.', '彩铅画《孔雀》全图。两人的背影中，束起的头发与蓝绿色孔雀羽毛交叠。'],
