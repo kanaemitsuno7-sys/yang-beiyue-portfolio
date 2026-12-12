@@ -10,15 +10,27 @@ const pageCopy = {
   title: ['YANG BEIYUE | Paintings & Illustrations', 'YANG BEIYUE｜绘画与插画作品集'],
   description: ['Paintings and illustrations by Yang Beiyue, an illustration student at Takarazuka University. Explore her work in colored pencil, graphite, oil, acrylic and digital media.', 'YANG BEIYUE 的绘画与插画作品集。就读于宝塚大学，学习插画，作品涵盖彩铅、素描、油画、丙烯与数字插画。'],
   language: ['Display language', '显示语言'], skip: ['Skip to the artworks', '跳至绘画作品'], brand: ['Portfolio', '作品集'],
+  navContact: ['Contact', '联系'], pdfLabel: ['Portfolio PDF in Japanese','日文作品集 PDF'],
+  backCover:['Previous cover','上一张封面'], nextCover:['Next cover','下一张封面'],
+  portraitZoom:['View this stage of the portrait','放大查看这个绘制阶段'],
+  riverHeading:['Painting the light again','重画一束光。'],
+  riverBody:['I returned to a drawing I found in an old album, this time looking closely at light and shade. Compare the folds of the white dress and how the light falls on the stones under the water.', '翻出相册里的旧画，我重新观察了光与影。可以把两幅画叠在一起，看看白裙上的衣褶和水底的石头是怎样受光的。'],
+  riverOne:['Riverside illustration, upper image in the portfolio','河边插画，纸质版上图'],
+  riverTwo:['Riverside illustration, lower image in the portfolio','河边插画，纸质版下图'],
+  compareLabel:['Slide to compare the two drawings','左右滑动，对照两幅画'],
+  fishHeading:['Goldfish colors,<br>tailored into a dress','把金鱼的颜色，<br>穿在身上。'],
+  fishBody:['I studied the gold of the scales and the translucent reds of the tail in colored pencil. Those colors found their way into the sleeves and hem of a dress.', '从鳞片的金色到半透明尾鳍的红色，我把画金鱼时观察到的颜色，用在了裙子的袖口和裙摆上。'],
+  fishStudy:['Goldfish studies','金鱼习作'], fishDesign:['Costume design','服装设计'],
+  openArt:['View artwork details','查看作品详情'],
   navWorks: ['Works', '绘画作品'], navNotes: ['Process', '创作手记'], navProfile: ['About', '关于作者'], navCraft: ['Handcrafts', '手作'],
   navPDF: ['PDF (JP) <span aria-hidden="true">↗</span>', '日文 PDF <span aria-hidden="true">↗</span>'], menu: ['Menu <span aria-hidden="true">☰</span>', '目录 <span aria-hidden="true">☰</span>'],
-  hero: ['The sheen of hair,<br> a peacock’s feathers<span>.</span>', '发丝的光，<br>孔雀的羽<span>。</span>'],
-  intro: ['My ponytail reminded me of a peacock’s feathers. I layered colored pencil to catch the different ways they shine.', '扎起的头发，让我想起了孔雀的羽毛。我用彩铅一层层叠色，画出两种不同的光泽。'],
+  hero: ['Hair &amp;<br> feathers<span>.</span>', '发丝的光，<br>孔雀的羽<span>。</span>'],
+  intro: ['My ponytail reminded me of a peacock’s feathers. I layered colored pencil to catch the different ways they shine.', '扎起的头发，让我想起了孔雀的羽毛。<br>我用彩铅叠色，画出两种不同的光泽。'],
   school: ['Takarazuka University · Faculty of Tokyo Media Arts<br>Department of Media Arts · Illustration', '宝塚大学　东京媒体艺术学部<br>媒体艺术学科　插画方向'],
-  ctaWorks: ['View artworks <span aria-hidden="true">↓</span>', '浏览绘画作品 <span aria-hidden="true">↓</span>'], ctaNotes: ['Process notes ↗', '看创作手记 ↗'],
+  ctaWorks: ['View works', '浏览作品'], ctaNotes: ['Process notes ↗', '看创作手记 ↗'],
   plateTitle: ['<em>Fig. 01</em>　Peacock', '<em>Fig. 01</em>　孔雀'], plateMedium: ['Colored pencil · 8 hours', '彩铅　／　8 小时'],
   feather: ['01　Feather markings', '01　羽毛的纹样'], hair: ['02　Light on hair', '02　发丝的光泽'], pencilMarks: ['Pencil marks', '彩铅笔触'],
-  gallery: ['The collection <em>Works on paper &amp; canvas</em>', '绘画作品目录 <em>Works on paper &amp; canvas</em>'],
+  gallery: ['Artworks', '绘画作品'],
   notes: ['Painting a<br> self-portrait', '一幅自画像，<br>是怎样画成的。'], notesSub: ['Four stages in oil', 'Portrait in progress'],
   notesBody: ['I drew the outline on a red ground, then built up light and shadow on the face and color in the hair. These four images trace the three months I spent on the painting.', '在红色底子上勾出轮廓，再逐步画出面部的明暗和头发的色彩。作品集中留下的四个画面，记录了这幅油画自画像历时三个月的变化。'],
   filmTitle: ['Self-Portrait · Oil', '自画像　／　油画'],
@@ -26,13 +38,13 @@ const pageCopy = {
   identity: ['From Shanghai, China<br>Takarazuka University · Faculty of Tokyo Media Arts<br>Department of Media Arts · Illustration', '来自中国上海<br>宝塚大学　东京媒体艺术学部<br>媒体艺术学科　插画方向'],
   bio: ['I draw the light on hair, the folds in a piece of cloth and the color of water. I work with pencils, paint and digital brushes. Drawing people from life is a starting point for me. I like to see where an illustration can take what I first observed.', '落在头发上的光、布料的褶皱、水面的颜色，都是我想画的东西。我习惯用铅笔、颜料和数字画笔记录身边的细节。从观察一个人、画下他的样子开始，我也喜欢把这些观察延伸成插画。'],
   tools: ['Tools　Procreate, Photoshop, Illustrator and InDesign', '使用工具　Procreate、Photoshop、Illustrator、InDesign'],
-  craft: ['Handcrafts <em>Objects &amp; experiments</em>', '绘画之外的手作 <em>Objects &amp; experiments</em>'],
+  craft: ['Handcrafts', '绘画之外的手作'],
   craftIntro: ['Alongside drawing, I work with fabric and stone and paint on three-dimensional forms.', '画画之余，我也用布料、宝石做设计，尝试在立体造型上着色。'],
   contact: ['Get in touch', '联系方式'], thanks: ['Thank you for taking the time to look through my work.', '谢谢你花时间看完我的作品。'],
-  openPDF: ['Open portfolio PDF (Japanese) ↗', '打开日文作品集 PDF ↗'], email: ['Email', '邮箱'],
-  backTop: ['Back to top ↑', '返回页首 ↑'], close: ['Close ×', '关闭 ×'], prev: ['← Previous work', '← 上一件'], next: ['Next work →', '下一件 →'],
-  sourcePDF: ['View in the Japanese PDF ↗', '查看日文 PDF 对应页 ↗'],
-  heroAlt: ['Peacock, in colored pencil. Seen from behind, two figures’ tied hair merges with blue-green feathers.', '彩铅画《孔雀》全图。两人的背影中，束起的头发与蓝绿色孔雀羽毛交叠。'],
+  openPDF: ['Open portfolio PDF (Japanese)', '打开日文作品集 PDF'], email: ['Email', '邮箱'],
+  backTop: ['Back to top ↑', '返回页首 ↑'], close: ['Close ×', '关闭 ×'], prev: ['Previous work', '上一件'], next: ['Next work', '下一件'],
+  sourcePDF: ['View in the Japanese PDF', '查看日文 PDF 对应页'],
+  heroAlt: ['Detail of Peacock. Blue-green feathers mingle with the figures’ hair.', '彩铅画《孔雀》局部。两人的背影中，束起的头发与蓝绿色孔雀羽毛交叠。'],
   featherAlt: ['Detail of pencil strokes in a peacock feather', '局部：彩铅笔触描绘的孔雀羽毛'], hairAlt: ['Detail of layered pencil strokes in the hair', '局部：发丝上层层叠加的彩铅笔触'],
   stageAlt: ['Outline of the self-portrait on a red ground', '红色底子上的自画像轮廓'], profileAlt: ['Character illustration from the introduction to the printed portfolio', '纸质作品集个人介绍页中的人物插画'],
   expandHero: ['Enlarge Peacock', '放大《孔雀》全图'], heroDetails: ['Details of Peacock', '《孔雀》局部'], filterLabel: ['Filter by medium', '按画材或表现形式筛选'],
@@ -40,7 +52,12 @@ const pageCopy = {
 };
 
 const interfaceCopy = {
-  all:['すべて','All','全部'], pencils:['鉛筆・色鉛筆','Graphite & colored pencil','素描与彩铅'],
+  printed:['ポートフォリオの誌面','Portfolio layout','纸质版排版'],
+  feature:['{title}　/　{medium}','{title}  /  {medium}','{title}　/　{medium}'],
+  noteLink:['制作ノートを見る','See studio notes','查看创作手记'],
+  portraitTab:['自画像','Self-Portrait','自画像'],riverTab:['川辺の光','Riverside','河边的光'],fishTab:['金魚と衣装','Goldfish','金鱼与服装'],
+  feather:['羽の模様','Feather markings','羽毛的纹样'],hair:['髪の艶','Light on hair','发丝的光泽'],
+  all:['すべて','All','全部'], pencils:['鉛筆・色鉛筆','Pencil','素描与彩铅'],
   paint:['油彩・アクリル','Oil & acrylic','油画与丙烯'], illustration:['イラスト','Illustration','插画'],
   openMenu:['目次を開く','Open menu','打开目录'],closeMenu:['目次を閉じる','Close menu','关闭目录'],
   plateLabel:['{title}の全図と作品解説','View {title} and read the artist’s notes','查看《{title}》全图与作品说明'],
@@ -50,7 +67,7 @@ const interfaceCopy = {
   book:['ポートフォリオ','Printed portfolio','纸质作品集'],pages:['{n}ページ','Pages {n}','第 {n} 页'],
   zoomOut:['全図に戻す −','Fit to view −','查看全图 −'], zoomIn:['細部を拡大 ＋','Enlarge detail +','放大细节 ＋'],
   craftGroup:['手仕事の余白','Handcrafts','绘画之外的手作'], materials:['素材・手法','Materials & process','材料与技法'],
-  openCraft:['写真と制作資料を見る ↗','View photos & process ↗','查看照片与制作过程 ↗'],
+  openCraft:['写真と制作資料を見る','View photos & process','查看照片与制作过程'],
   play:['映像を再生 ▷','Play film ▷','播放短片 ▷'], pause:['一時停止 Ⅱ','Pause Ⅱ','暂停 Ⅱ'],
   playLabel:['自画像の制作記録を再生','Play the self-portrait film','播放自画像创作短片'],
   pauseLabel:['制作記録を一時停止','Pause the self-portrait film','暂停自画像创作短片']
@@ -87,7 +104,7 @@ function applyPageLanguage() {
       if (target === language && !event.ctrlKey && !event.metaKey) { event.preventDefault(); return; }
       const sections = [...document.querySelectorAll('main > section[id]')];
       const current = sections.filter(s => s.getBoundingClientRect().top < innerHeight * .35).pop();
-      link.href = urlFor(current && current.id !== 'top' ? current.id : '');
+      link.href = urlFor(location.hash.startsWith('#work-') ? location.hash : current && current.id !== 'top' ? current.id : '');
     });
   }
 }
@@ -122,12 +139,12 @@ const artworkText = {
     zh: ['自画像中的眼睛', '近距离描绘眼睑、虹膜和眼白细小血丝的油画习作。', '这次我只画自己的眼睛，连熬夜后眼白里的血丝也仔细观察。靠近了看，眼睑的厚度和瞳孔里映入的光都变得清晰。']
   },
   goldfish: {
-    en: ['Goldfish', 'Figures dressed in the reds and golds of a goldfish beside a fish tank.', 'I used colored pencils to study the colors and sheen of goldfish. Their charm gave me the idea for a costume. The studies of the fish sit alongside the outfit I designed from them.'],
+    en: ['Goldfish', 'A figure dressed in the reds and golds of a goldfish beside a fish tank.', 'I studied the colors and sheen of goldfish in colored pencil. Their charm gave me the idea for a costume. The studies of the fish sit alongside the outfit I designed from them.'],
     zh: ['金鱼', '鱼缸旁的人物身着融入金鱼红色与金色的服装。', '我先用彩铅观察和描绘金鱼的色彩与光泽，再从它们可爱的姿态出发设计服装。这里并排放着金鱼习作和由此延伸出的服装设计。']
   },
   summer: {
-    en: ['Summer', 'A summer illustration with a figure holding a lotus leaf, goldfish at the water’s edge and sandals.', 'I drew this as a Japanese midsummer greeting. I wanted the water, the lotus leaf and the sandals to suggest a moment of coolness even in the glare of the summer sun.'],
-    zh: ['夏', '人物手持荷叶，水边配有金鱼与凉鞋的夏日插画。', '我以日本夏季问候卡为主题，想画出烈日下的一丝凉意。水、荷叶和凉鞋让我能把阳光的耀眼与盛夏片刻的舒适放在同一张画里。']
+    en: ['Summer', 'A figure shades herself with a lotus leaf beside two goldfish.', 'I drew this as a Japanese midsummer greeting. I wanted the water, the lotus leaf and the sandals to suggest a moment of coolness even in the glare of the summer sun.'],
+    zh: ['夏', '人物以荷叶遮阳，身旁有两条金鱼。', '我以日本夏季问候卡为主题，想画出烈日下的一丝凉意。水、荷叶和凉鞋让我能把阳光的耀眼与盛夏片刻的舒适放在同一张画里。']
   },
   'still-life-2': {
     en: ['Still Life II', 'A graphite still life with a glass and a box arranged on striped cloth.', 'The stripes of the cloth show through the glass, while shadows fall across the flat faces of the box. The drawing brings these different shapes and textures together on one sheet.'],
